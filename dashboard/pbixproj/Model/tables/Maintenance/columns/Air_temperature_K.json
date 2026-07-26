@@ -1,0 +1,12 @@
+{
+  "name": "Air_temperature_K",
+  "dataType": "double",
+  "sourceColumn": "Air_temperature_K",
+  "summarizeBy": "average",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    }
+  ]
+}

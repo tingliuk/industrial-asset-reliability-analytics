@@ -1,0 +1,12 @@
+{
+  "name": "Target",
+  "dataType": "int64",
+  "sourceColumn": "Target",
+  "summarizeBy": "sum",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    }
+  ]
+}

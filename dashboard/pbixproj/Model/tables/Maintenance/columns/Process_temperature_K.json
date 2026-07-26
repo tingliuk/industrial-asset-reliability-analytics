@@ -1,0 +1,12 @@
+{
+  "name": "Process_temperature_K",
+  "dataType": "double",
+  "sourceColumn": "Process_temperature_K",
+  "summarizeBy": "average",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Failure_Status",
+  "dataType": "string",
+  "sourceColumn": "Failure_Status",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    }
+  ]
+}

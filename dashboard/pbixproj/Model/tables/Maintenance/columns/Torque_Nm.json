@@ -1,0 +1,12 @@
+{
+  "name": "Torque_Nm",
+  "dataType": "double",
+  "sourceColumn": "Torque_Nm",
+  "summarizeBy": "average",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    }
+  ]
+}

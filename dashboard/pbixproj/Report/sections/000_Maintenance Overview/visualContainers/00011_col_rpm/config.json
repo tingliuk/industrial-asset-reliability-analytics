@@ -1,0 +1,67 @@
+{
+  "name": "vc_rpm",
+  "layouts": [
+    {
+      "id": 0,
+      "position": {
+        "x": 860,
+        "y": 420,
+        "z": 11,
+        "width": 400,
+        "height": 280
+      }
+    }
+  ],
+  "singleVisual": {
+    "visualType": "clusteredColumnChart",
+    "projections": {
+      "Category": [
+        {
+          "queryRef": "Maintenance.Failure_Status"
+        }
+      ],
+      "Y": [
+        {
+          "queryRef": "Maintenance.Avg RPM"
+        }
+      ]
+    },
+    "prototypeQuery": {
+      "Version": 2,
+      "From": [
+        {
+          "Name": "m",
+          "Entity": "Maintenance",
+          "Type": 0
+        }
+      ],
+      "Select": [
+        {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Source": "m"
+              }
+            },
+            "Property": "Failure_Status"
+          },
+          "Name": "Maintenance.Failure_Status",
+          "NativeReferenceName": "Failure_Status"
+        },
+        {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Source": "m"
+              }
+            },
+            "Property": "Avg RPM"
+          },
+          "Name": "Maintenance.Avg RPM",
+          "NativeReferenceName": "Avg RPM"
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

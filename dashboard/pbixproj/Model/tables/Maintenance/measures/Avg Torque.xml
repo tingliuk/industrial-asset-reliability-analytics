@@ -1,0 +1,3 @@
+<Measure Name="Avg Torque">
+  <FormatString>#,0.00</FormatString>
+</Measure>

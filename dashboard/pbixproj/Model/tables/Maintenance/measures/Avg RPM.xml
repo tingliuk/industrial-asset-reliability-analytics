@@ -1,0 +1,3 @@
+<Measure Name="Avg RPM">
+  <FormatString>#,0</FormatString>
+</Measure>

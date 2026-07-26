@@ -1,0 +1,50 @@
+{
+  "name": "vc_avg_tool_wear",
+  "layouts": [
+    {
+      "id": 0,
+      "position": {
+        "x": 680,
+        "y": 20,
+        "z": 3,
+        "width": 200,
+        "height": 100
+      }
+    }
+  ],
+  "singleVisual": {
+    "visualType": "card",
+    "projections": {
+      "Values": [
+        {
+          "queryRef": "Maintenance.Avg Tool Wear"
+        }
+      ]
+    },
+    "prototypeQuery": {
+      "Version": 2,
+      "From": [
+        {
+          "Name": "m",
+          "Entity": "Maintenance",
+          "Type": 0
+        }
+      ],
+      "Select": [
+        {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Source": "m"
+              }
+            },
+            "Property": "Avg Tool Wear"
+          },
+          "Name": "Maintenance.Avg Tool Wear",
+          "NativeReferenceName": "Avg Tool Wear"
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

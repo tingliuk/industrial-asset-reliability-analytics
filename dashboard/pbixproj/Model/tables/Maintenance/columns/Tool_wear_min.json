@@ -1,0 +1,12 @@
+{
+  "name": "Tool_wear_min",
+  "dataType": "int64",
+  "sourceColumn": "Tool_wear_min",
+  "summarizeBy": "average",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    }
+  ]
+}

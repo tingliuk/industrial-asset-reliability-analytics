@@ -1,0 +1,3 @@
+<Measure Name="Total Failures">
+  <FormatString>#,0</FormatString>
+</Measure>

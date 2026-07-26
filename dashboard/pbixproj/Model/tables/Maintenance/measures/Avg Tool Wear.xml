@@ -1,0 +1,3 @@
+<Measure Name="Avg Tool Wear">
+  <FormatString>#,0.0</FormatString>
+</Measure>

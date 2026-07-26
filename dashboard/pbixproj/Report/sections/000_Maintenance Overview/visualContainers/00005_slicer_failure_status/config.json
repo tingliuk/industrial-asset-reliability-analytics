@@ -1,0 +1,50 @@
+{
+  "name": "vc_slicer_status",
+  "layouts": [
+    {
+      "id": 0,
+      "position": {
+        "x": 1100,
+        "y": 20,
+        "z": 5,
+        "width": 160,
+        "height": 180
+      }
+    }
+  ],
+  "singleVisual": {
+    "visualType": "slicer",
+    "projections": {
+      "Values": [
+        {
+          "queryRef": "Maintenance.Failure_Status"
+        }
+      ]
+    },
+    "prototypeQuery": {
+      "Version": 2,
+      "From": [
+        {
+          "Name": "m",
+          "Entity": "Maintenance",
+          "Type": 0
+        }
+      ],
+      "Select": [
+        {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Source": "m"
+              }
+            },
+            "Property": "Failure_Status"
+          },
+          "Name": "Maintenance.Failure_Status",
+          "NativeReferenceName": "Failure_Status"
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Maintenance_Dashboard",
+  "compatibilityLevel": 1550,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "relationships": [],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBIDesktopVersion",
+        "value": "2.99.621.0 (21.11)"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Maintenance\"]"
+      }
+    ]
+  }
+}

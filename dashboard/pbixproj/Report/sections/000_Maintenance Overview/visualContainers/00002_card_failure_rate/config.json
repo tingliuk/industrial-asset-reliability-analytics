@@ -1,0 +1,50 @@
+{
+  "name": "vc_failure_rate",
+  "layouts": [
+    {
+      "id": 0,
+      "position": {
+        "x": 460,
+        "y": 20,
+        "z": 2,
+        "width": 200,
+        "height": 100
+      }
+    }
+  ],
+  "singleVisual": {
+    "visualType": "card",
+    "projections": {
+      "Values": [
+        {
+          "queryRef": "Maintenance.Failure Rate"
+        }
+      ]
+    },
+    "prototypeQuery": {
+      "Version": 2,
+      "From": [
+        {
+          "Name": "m",
+          "Entity": "Maintenance",
+          "Type": 0
+        }
+      ],
+      "Select": [
+        {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Source": "m"
+              }
+            },
+            "Property": "Failure Rate"
+          },
+          "Name": "Maintenance.Failure Rate",
+          "NativeReferenceName": "Failure Rate"
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

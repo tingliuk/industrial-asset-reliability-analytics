@@ -1,0 +1,82 @@
+{
+  "name": "vc_failure_type",
+  "layouts": [
+    {
+      "id": 0,
+      "position": {
+        "x": 460,
+        "y": 140,
+        "z": 7,
+        "width": 440,
+        "height": 260
+      }
+    }
+  ],
+  "singleVisual": {
+    "visualType": "clusteredBarChart",
+    "projections": {
+      "Category": [
+        {
+          "queryRef": "Maintenance.Failure_Type"
+        }
+      ],
+      "Y": [
+        {
+          "queryRef": "Maintenance.Total Machines"
+        }
+      ]
+    },
+    "prototypeQuery": {
+      "Version": 2,
+      "From": [
+        {
+          "Name": "m",
+          "Entity": "Maintenance",
+          "Type": 0
+        }
+      ],
+      "Select": [
+        {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Source": "m"
+              }
+            },
+            "Property": "Failure_Type"
+          },
+          "Name": "Maintenance.Failure_Type",
+          "NativeReferenceName": "Failure_Type"
+        },
+        {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Source": "m"
+              }
+            },
+            "Property": "Total Machines"
+          },
+          "Name": "Maintenance.Total Machines",
+          "NativeReferenceName": "Total Machines"
+        }
+      ],
+      "OrderBy": [
+        {
+          "Direction": 2,
+          "Expression": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Source": "m"
+                }
+              },
+              "Property": "Total Machines"
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

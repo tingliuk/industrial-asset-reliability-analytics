@@ -1,0 +1,12 @@
+{
+  "name": "Rotational_speed_rpm",
+  "dataType": "int64",
+  "sourceColumn": "Rotational_speed_rpm",
+  "summarizeBy": "average",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    }
+  ]
+}

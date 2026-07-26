@@ -1,0 +1,12 @@
+{
+  "name": "UDI",
+  "dataType": "int64",
+  "sourceColumn": "UDI",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    }
+  ]
+}

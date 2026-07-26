@@ -1,0 +1,50 @@
+{
+  "name": "vc_total_machines",
+  "layouts": [
+    {
+      "id": 0,
+      "position": {
+        "x": 20,
+        "y": 20,
+        "z": 0,
+        "width": 200,
+        "height": 100
+      }
+    }
+  ],
+  "singleVisual": {
+    "visualType": "card",
+    "projections": {
+      "Values": [
+        {
+          "queryRef": "Maintenance.Total Machines"
+        }
+      ]
+    },
+    "prototypeQuery": {
+      "Version": 2,
+      "From": [
+        {
+          "Name": "m",
+          "Entity": "Maintenance",
+          "Type": 0
+        }
+      ],
+      "Select": [
+        {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Source": "m"
+              }
+            },
+            "Property": "Total Machines"
+          },
+          "Name": "Maintenance.Total Machines",
+          "NativeReferenceName": "Total Machines"
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name": "vc_torque",
+  "layouts": [
+    {
+      "id": 0,
+      "position": {
+        "x": 440,
+        "y": 420,
+        "z": 10,
+        "width": 400,
+        "height": 280
+      }
+    }
+  ],
+  "singleVisual": {
+    "visualType": "clusteredColumnChart",
+    "projections": {
+      "Category": [
+        {
+          "queryRef": "Maintenance.Failure_Status"
+        }
+      ],
+      "Y": [
+        {
+          "queryRef": "Maintenance.Avg Torque"
+        }
+      ]
+    },
+    "prototypeQuery": {
+      "Version": 2,
+      "From": [
+        {
+          "Name": "m",
+          "Entity": "Maintenance",
+          "Type": 0
+        }
+      ],
+      "Select": [
+        {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Source": "m"
+              }
+            },
+            "Property": "Failure_Status"
+          },
+          "Name": "Maintenance.Failure_Status",
+          "NativeReferenceName": "Failure_Status"
+        },
+        {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Source": "m"
+              }
+            },
+            "Property": "Avg Torque"
+          },
+          "Name": "Maintenance.Avg Torque",
+          "NativeReferenceName": "Avg Torque"
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

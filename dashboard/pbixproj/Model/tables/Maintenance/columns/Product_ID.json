@@ -1,0 +1,12 @@
+{
+  "name": "Product_ID",
+  "dataType": "string",
+  "sourceColumn": "Product_ID",
+  "summarizeBy": "none",
+  "annotations": [
+    {
+      "name": "SummarizationSetBy",
+      "value": "User"
+    }
+  ]
+}

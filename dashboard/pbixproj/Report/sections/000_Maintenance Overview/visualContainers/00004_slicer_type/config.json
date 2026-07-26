@@ -1,0 +1,50 @@
+{
+  "name": "vc_slicer_type",
+  "layouts": [
+    {
+      "id": 0,
+      "position": {
+        "x": 920,
+        "y": 20,
+        "z": 4,
+        "width": 160,
+        "height": 180
+      }
+    }
+  ],
+  "singleVisual": {
+    "visualType": "slicer",
+    "projections": {
+      "Values": [
+        {
+          "queryRef": "Maintenance.Type"
+        }
+      ]
+    },
+    "prototypeQuery": {
+      "Version": 2,
+      "From": [
+        {
+          "Name": "m",
+          "Entity": "Maintenance",
+          "Type": 0
+        }
+      ],
+      "Select": [
+        {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Source": "m"
+              }
+            },
+            "Property": "Type"
+          },
+          "Name": "Maintenance.Type",
+          "NativeReferenceName": "Type"
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
